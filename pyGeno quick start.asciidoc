@@ -1,0 +1,5 @@
+import pyGeno.bootstrap as B
+
+To download and install CRCh37.75: B.importHumanReference()
+
+This one is more for testing it's polymorphism package with only one SNP: B.importDummySRY()
