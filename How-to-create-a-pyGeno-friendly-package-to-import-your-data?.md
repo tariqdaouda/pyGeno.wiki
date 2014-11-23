@@ -1,6 +1,6 @@
 Create a folder that contains:
 
-(1) your manifest.ini file (required, file 1) containing all necessary informations as explained [here](http://bioinfo.iric.ca/~daoudat/pyGeno/importation.html):
+(1) your manifest.ini file (required, file 1) containing all necessary informations as explained [here](http://bioinfo.iric.ca/~daoudat/pyGeno/importation.html)
 
 (2) your data file (optional, file 2)
 
